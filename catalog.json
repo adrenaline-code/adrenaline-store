@@ -264,6 +264,17 @@
       "sha256": "5f89822e9e51d282a30e829d0dab6cf24e4d3fbc26880ab17baa55dbe64ef250",
       "icon": "icons/cluster-dashboard.png?v=1",
       "description": "Instrument cluster themes (Eco, Sport, Comfort...) for the Coolray dashboard."
+    },
+    {
+      "id": "sx11-navi",
+      "name": "SX11 Navi",
+      "packageName": "dev.sx11lab.navi",
+      "versionName": "0.2",
+      "versionCode": 2,
+      "apkUrl": "https://github.com/adrenaline-code/adrenaline-store/releases/download/apps/sx11-navi-0.2.apk",
+      "sha256": "8b998055836e3114e6466e79e8249d50c67aea4f9ec3354778eff13571b26ed8",
+      "icon": "icons/sx11-navi.png?v=2",
+      "description": "SX11 navigation map (الخريطة) for the head unit."
     }
   ]
 }
